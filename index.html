@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Sana's Movie Night</title>
+  <meta name="description" content="Grade 8 Unit 2 practice games: fractions, integers, decimals and order of operations at Sana's movie night. No calculators.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="home">
+  <header class="home-header">
+    <h1>Sana's Movie Night</h1>
+    <p class="lede">Unit 2: Fractions, Integers, Decimals and Order of Operations. Help Sana run the Grade 8 movie night: pick a game to play after each lesson. No calculators in this unit.</p>
+  </header>
+
+  <main>
+    <div class="cabinet">
+      <div class="marquee" aria-hidden="true">NOW SHOWING · PICK A GAME</div>
+      <div class="screen">
+        <ol class="tiles" aria-label="Games">
+          <li>
+            <a class="tile live" href="snack-mix/" data-game="snack-mix">
+              <span class="tile-lesson">Lesson 1</span>
+              <span class="tile-icon" aria-hidden="true">🍿</span>
+              <span class="tile-name">Snack Mix</span>
+              <span class="tile-skill">Adding and subtracting fractions</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="brownie-pan/" data-game="brownie-pan">
+              <span class="tile-lesson">Lesson 2</span>
+              <span class="tile-icon" aria-hidden="true">🍫</span>
+              <span class="tile-name">Brownie Pan</span>
+              <span class="tile-skill">Multiplying fractions</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="ribbon-cutter/" data-game="ribbon-cutter">
+              <span class="tile-lesson">Lesson 3</span>
+              <span class="tile-icon" aria-hidden="true">🎀</span>
+              <span class="tile-name">Ribbon Cutter</span>
+              <span class="tile-skill">Dividing fractions</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="fund-tracker/" data-game="fund-tracker">
+              <span class="tile-lesson">Lesson 4</span>
+              <span class="tile-icon" aria-hidden="true">💰</span>
+              <span class="tile-name">Fund Tracker</span>
+              <span class="tile-skill">Adding integers</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live boss" href="intermission-boss/" data-game="intermission-boss">
+              <span class="tile-lesson">Mid-unit · Boss</span>
+              <span class="tile-icon" aria-hidden="true">🎟️</span>
+              <span class="tile-name">Intermission Boss</span>
+              <span class="tile-skill">Lessons 1 to 4</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="rise-and-drop/" data-game="rise-and-drop">
+              <span class="tile-lesson">Lesson 5</span>
+              <span class="tile-icon" aria-hidden="true">🌡️</span>
+              <span class="tile-name">Rise and Drop</span>
+              <span class="tile-skill">Subtracting integers</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="miras-climb/" data-game="miras-climb">
+              <span class="tile-lesson">Lesson 6</span>
+              <span class="tile-icon" aria-hidden="true">🏔️</span>
+              <span class="tile-name">Mira's Climb</span>
+              <span class="tile-skill">Multiplying and dividing integers</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="popcorn-stand/" data-game="popcorn-stand">
+              <span class="tile-lesson">Lesson 7</span>
+              <span class="tile-icon" aria-hidden="true">🥤</span>
+              <span class="tile-name">Popcorn Stand</span>
+              <span class="tile-skill">Multiplying and dividing decimals</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live" href="make-the-target/" data-game="make-the-target">
+              <span class="tile-lesson">Lesson 8</span>
+              <span class="tile-icon" aria-hidden="true">🎯</span>
+              <span class="tile-name">Make the Target</span>
+              <span class="tile-skill">Order of operations</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile live boss" href="premiere-boss/" data-game="premiere-boss">
+              <span class="tile-lesson">Unit review · Boss</span>
+              <span class="tile-icon" aria-hidden="true">🎬</span>
+              <span class="tile-name">Premiere Boss</span>
+              <span class="tile-skill">The whole unit</span>
+              <span class="tile-status">Play</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+      <div class="curtain-floor" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <footer class="home-footer">
+    <p>Your stars are saved on this device only. Nothing is sent anywhere.</p>
+    <button type="button" class="link-button" id="reset-progress">Reset my stars</button>
+    <p><a href="teacher/">For teachers: how to use this site</a></p>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
