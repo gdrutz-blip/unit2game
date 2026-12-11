@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Teacher Page · Sana's Movie Night</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="game-page teacher-page">
+  <header class="topbar">
+    <a class="back" href="../">← Lobby</a>
+    <h1>Teacher page</h1>
+  </header>
+
+  <main class="game teacher">
+    <section class="share-card">
+      <div class="share-text">
+        <h2>Share the site</h2>
+        <p class="site-url">gdrutz-blip.github.io/unit2game</p>
+        <p>Post the link in Google Classroom, or write it on the board. Students type the address on a Chromebook or a phone.</p>
+        <div class="actions no-print">
+          <button type="button" class="btn primary" id="print-page">Print this page</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to use it</h2>
+      <ul>
+        <li><strong>After each lesson:</strong> each of the 8 lessons has its own game. Students play it to review, in class as an early-finisher task or at home.</li>
+        <li><strong>At home:</strong> post the link in Google Classroom with the lesson’s game named, for example “Play Ribbon Cutter after Lesson 3.”</li>
+        <li><strong>Mid-unit review:</strong> the Intermission Boss mixes Lessons 1 to 4 (fractions and adding integers).</li>
+        <li><strong>Unit review:</strong> students pick the games for the lessons they found hardest, then try the Premiere Boss. It mixes all 8 lessons, asks them to pick the operation for a story, and ends with a multi-step movie-night fund problem.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How each game works</h2>
+      <ul>
+        <li>Each round has 6 questions (the Premiere Boss has 10). The numbers are new every time and kept friendly for no-calculator work.</li>
+        <li>Fraction answers are typed, for example <code>17/12</code> or <code>1 5/12</code> (both count). They must be in lowest terms: <code>10/12</code> gets “simplify it” feedback, not a mark. Integers use a minus sign, for example <code>-7</code>.</li>
+        <li>After <strong>one</strong> wrong try, students get a hint that uses the lesson’s key move. Many common mistakes from the lessons get their own feedback, for example adding the denominators, flipping the wrong fraction, (−9) + 4 written as −13, 4 − (−6) written as −2, 0.4 × 0.3 written as 1.2, and −3² treated as 9.</li>
+        <li>After a <strong>second</strong> wrong try, the game shows the worked solution. Students can then press <strong>Try a similar one</strong> for the same kind of question with new numbers. Practice questions don’t change their points.</li>
+        <li>Scoring: 2 points for a first-try answer, 1 for a second try. A finished round earns 1 to 3 stars, and the game’s tile on the home screen gets a star.</li>
+        <li>There are no timers. Nothing flashes.</li>
+        <li><strong>No calculator:</strong> this unit has no calculator. Instead, every game has an optional 📏 Tools button in the top bar with a 12 × 12 multiplication chart, fraction strips and an integer number line from −20 to 20, like the strips and number lines in the lessons. The tools show facts only and never do the question. The panel is closed until a student opens it. To turn the tools off for the whole site (for example before the test), set <code>ENABLED = false</code> at the top of <code>assets/js/tools.js</code> in the repo and push.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The games</h2>
+      <div class="table-wrap">
+        <table class="teacher-table">
+          <thead><tr><th scope="col">Lesson</th><th scope="col">Game</th><th scope="col">Expectation</th><th scope="col">Students practise</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><a href="../snack-mix/">Snack Mix</a></td><td>B2.5</td><td>Adding and subtracting fractions with the same and different denominators, mixed numbers with estimating first, regrouping, and fixing “add the denominators” mistakes.</td></tr>
+            <tr><td>2</td><td><a href="../brownie-pan/">Brownie Pan</a></td><td>B2.6</td><td>Multiplying fractions with the area model, simplifying before multiplying, whole numbers × fractions, mixed numbers, and “bigger or smaller than?” without multiplying.</td></tr>
+            <tr><td>3</td><td><a href="../ribbon-cutter/">Ribbon Cutter</a></td><td>B2.6</td><td>Dividing fractions: how many pieces fit, reciprocals, keep-change-flip, mixed numbers, “bigger or smaller than?”, and full groups with a leftover.</td></tr>
+            <tr><td>4</td><td><a href="../fund-tracker/">Fund Tracker</a></td><td>B2.4</td><td>Adding integers with the same and different signs, temperature and money stories, grouping positives and negatives, a week of fund balances in a table, and fixing sign mistakes.</td></tr>
+            <tr><td>Mid-unit</td><td><a href="../intermission-boss/">Intermission Boss (boss)</a></td><td>B2.4 to B2.6</td><td>A mix of Lessons 1 to 4, plus a “which operation?” story question.</td></tr>
+            <tr><td>5</td><td><a href="../rise-and-drop/">Rise and Drop</a></td><td>B2.4</td><td>Subtracting integers by adding the opposite, change in temperature (final − start), the distance between two heights, mixed + and −, and fixing sign mistakes.</td></tr>
+            <tr><td>6</td><td><a href="../miras-climb/">Mira’s Climb</a></td><td>B2.7</td><td>Multiplying and dividing integers, counting the negatives, Mira’s climbs and rewinds (rate × time), missing numbers, and 0 ÷ a negative.</td></tr>
+            <tr><td>7</td><td><a href="../popcorn-stand/">Popcorn Stand</a></td><td>B2.1</td><td>Multiplying and dividing by 10, 100, 1000, 0.1 and 0.01, multiplying and dividing decimals by counting decimal places and using powers of ten, and money and batch stories.</td></tr>
+            <tr><td>8</td><td><a href="../make-the-target/">Make the Target</a></td><td>B2.1</td><td>Order of operations with integers, exponents (including (−3)² and −3²), left-to-right ties, fractions in brackets, and placing brackets to hit a target number.</td></tr>
+            <tr><td>Review</td><td><a href="../premiere-boss/">Premiere Boss (boss)</a></td><td>All</td><td>Questions from all 8 lessons, a “which operation?” story, and a multi-step fund problem with integers, a decimal price and a fraction.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Matches the Unit 2 materials</h2>
+      <ul>
+        <li>The story is the unit’s: Sana runs the Grade 8 movie night. Lesson 6 follows Mira the mountain guide, with up as positive and rewinding the helmet camera as negative time.</li>
+        <li>Each game’s key move is the one from its lesson, and the hints use the lessons’ examples and traps.</li>
+        <li>No calculators, as in the unit.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <ul>
+        <li>No logins, no accounts and no names. Nothing students type is sent anywhere. The site is set up to block it from contacting any server.</li>
+        <li>Stars are saved only in the browser on that device. On a shared Chromebook, use <strong>Reset my stars</strong> at the bottom of the home screen.</li>
+        <li>Because stars stay on the device, the site can’t show you student results. Ask students to show you their stars, or use your exit tickets.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="../assets/js/teacher.js"></script>
+</body>
+</html>
